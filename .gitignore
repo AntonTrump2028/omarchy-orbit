@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+speech-cache/
+*.bak
+*.bak.*
+*.swp
+.venv/
+*.tar.gz

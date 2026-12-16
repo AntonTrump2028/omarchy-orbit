@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "kharabar.island",
+  "name": "Шмули Island",
+  "version": "1.0.0",
+  "author": "kharabar",
+  "description": "Центральный островок с часами и воспроизводимой музыкой",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Island",
+    "description": "Часы, название трека и управление музыкой",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}

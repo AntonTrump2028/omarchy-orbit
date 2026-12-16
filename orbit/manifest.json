@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "kharabar.orbit",
+  "name": "Orbit • Шмули",
+  "version": "2.2.0",
+  "author": "kharabar",
+  "description": "A per-display island with the native Omarchy widgets and a media shelf",
+  "kinds": ["bar"],
+  "entryPoints": { "bar": "Bar.qml" },
+  "omarchy": { "clonedFrom": "omarchy.bar" }
+}
